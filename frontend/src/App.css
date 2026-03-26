@@ -1,0 +1,76 @@
+
+:root {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 400px;
+  text-align: center;
+}
+
+h2 { color: #333; margin-bottom: 1.5rem; }
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input {
+  padding: 0.8rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+button {
+  padding: 0.8rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+
+.secondary-btn {
+  background: none;
+  color: #007bff;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  border: none;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.secondary-btn:hover {
+  color: #003d80;
+}
+
+/* Classe específica para centralizar no Registro */
+.btn-center {
+  display: block;
+  width: 100%;
+  text-align: center;
+}
+
+/* Classe caso você queira alinhar à direita ou esquerda no Login futuramente */
+.btn-right {
+  display: block;
+  width: 100%;
+  text-align: right;
+}
